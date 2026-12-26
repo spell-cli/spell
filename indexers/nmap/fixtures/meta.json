@@ -1,0 +1,9 @@
+{
+  "id": "nmap",
+  "name": "nmap",
+  "summary": "Network exploration tool and security / port scanner",
+  "version": "7.94SVN",
+  "source_kind": "manpage",
+  "source_ref": "nmap 7.94SVN --help and nmap(1) man page on Ubuntu 24.04",
+  "adapter_version": "1"
+}

@@ -1,0 +1,74 @@
+{
+  "examples": {
+    "log": [
+      {
+        "command": "svn log -l 5 -v",
+        "description": "Show the latest 5 log messages for the current directory with changed paths"
+      },
+      {
+        "command": "svn log bar.c@42",
+        "description": "Show the log for bar.c as of revision 42"
+      },
+      {
+        "command": "svn log -r BASE:HEAD foo.c",
+        "description": "Show log messages for incoming changes to foo.c"
+      },
+      {
+        "command": "svn log --stop-on-copy --limit 1 -r0:HEAD ^/branches/foo",
+        "description": "Show the log message for the revision that created /branches/foo"
+      }
+    ],
+    "merge": [
+      {
+        "command": "svn merge ^/trunk",
+        "description": "Sync merge changes from trunk into the current working copy"
+      },
+      {
+        "command": "svn merge -c50 ^/trunk",
+        "description": "Cherry-pick revision 50 from trunk"
+      },
+      {
+        "command": "svn merge -c50,54,60 -r65:68 ^/trunk",
+        "description": "Cherry-pick several revisions and a revision range"
+      },
+      {
+        "command": "svn merge ^/trunk@500 ^/bar",
+        "description": "Perform a 2-URL merge"
+      }
+    ],
+    "status": [
+      {
+        "command": "svn status wc",
+        "description": "Show the status of working copy wc"
+      },
+      {
+        "command": "svn status -u wc",
+        "description": "Show status with server out-of-date information"
+      },
+      {
+        "command": "svn status --show-updates --verbose wc",
+        "description": "Show verbose status with server information"
+      },
+      {
+        "command": "svn status",
+        "description": "Show locally modified items"
+      }
+    ],
+    "relocate": [
+      {
+        "command": "svn relocate http:// svn:// project1 project2",
+        "description": "Rewrite the repository URL prefix of project1 and project2"
+      },
+      {
+        "command": "svn relocate http://www.example.com/repo/project svn://svn.example.com/repo/project",
+        "description": "Relocate a working copy to a new repository URL"
+      }
+    ],
+    "switch": [
+      {
+        "command": "svn switch ^/branches/1.x-release",
+        "description": "Switch the working copy to the 1.x-release branch"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "hashcat -a 0 -m 400 <hash-file> <wordlist>",
+        "description": "Wordlist attack against phpass hashes"
+      },
+      {
+        "command": "hashcat -a 0 -m 0 <hash-file> <wordlist> -r <rules-file>",
+        "description": "Wordlist attack with rules against MD5"
+      },
+      {
+        "command": "hashcat -a 3 -m 0 <hash-file> ?a?a?a?a?a?a",
+        "description": "Brute-force mask attack against MD5"
+      },
+      {
+        "command": "hashcat -a 1 -m 0 <hash-file> <wordlist> <wordlist>",
+        "description": "Combinator attack against MD5"
+      },
+      {
+        "command": "hashcat -a 9 -m 500 <hash-file> <wordlist> -r <rules-file>",
+        "description": "Association attack against md5crypt"
+      }
+    ]
+  }
+}

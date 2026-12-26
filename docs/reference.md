@@ -555,7 +555,7 @@ binaries, and it is never used at runtime.
 
 ## Indexed tools
 
-Adapter coverage across the 20 available packs in `spellbookdata/packs/`
+Adapter coverage across the 39 available packs in `spellbookdata/packs/`
 (bootstrap packs are embedded in the binary and marked below):
 
 | Tool | Source | Scope |
@@ -580,8 +580,27 @@ Adapter coverage across the 20 available packs in `spellbookdata/packs/`
 | az | local azure-cli 2.94.1 help | top-level groups and major commands, 1,496 entries |
 | stripe | pinned binary help (1.57.0) | control and resource commands, 119 entries |
 | rclone | pinned binary help (1.76.1) | root with full global flag reference plus 55 commands |
+| awk | GNU Awk 5.2.1 help | root entry with 28 flags and 2 arguments; pattern scanning, fields, POSIX and GNU options |
+| cmake | pinned cmake 3.28.3 help | root entry with 69 flags and 2 arguments; configure, build, and install modes, generators, toolchains, examples |
+| find | GNU findutils 4.9.0 help | root entry with 80 single-dash options and operators plus 2 arguments; expressions for files, names, types, times |
+| gpg | gpg 2.4.4 help, man page, and dump-options | root entry with 354 flags and 1 argument; encrypt, decrypt, sign, verify, keys, examples |
+| grep | GNU grep 3.11 help | root entry with 50 flags and 2 arguments; search patterns, recursive and file options |
+| hashcat | hashcat 6.2.6 help | root entry with 114 flags and 2 arguments; 6 attack modes, 473 hash modes, GPU cracking options |
+| hydra | hydra 9.5 help | root entry with 35 flags and 3 arguments; login and password auditing options and supported services |
+| john | John the Ripper 1.9.0 usage and man page | root entry with 21 flags and 1 argument; password cracker modes and options |
+| nc | OpenBSD netcat 1.226 help and man page | root entry with 35 flags and 2 arguments; connect, listen, UDP, proxy, port scan |
+| nikto | nikto 2.1.5 help | root entry with 36 flags; web server scanner options |
+| nmap | nmap 7.94SVN help and man page | root entry with 130 flags and 1 argument; host discovery, scans, ports, scripts, output |
+| openssl | OpenSSL 3.0.13 help per command | root plus 53 standard commands (54 entries), 1842 flags and 23 arguments; certificates, TLS, crypto commands |
+| sed | GNU sed 4.9 help | root entry with 17 flags and 2 arguments; stream editing, regex, in-place options |
+| socat | socat 1.8.0.0 help and man page | root entry with 37 flags and 2 arguments; relay, tunnel, and socket options, examples |
+| sqlmap | sqlmap 1.8.4 help | root entry with 213 flags; SQL injection testing options |
+| ssh | OpenSSH 9.6p1 usage and man page | root entry with 45 flags and 2 arguments; remote shell, tunnels, proxy jump, keys, examples |
+| svn | Subversion 1.14.3 help for root plus 37 subcommands | 38 entries, 309 flags, and 71 arguments; checkout, commit, update, merge, revert, status; destructive hints for delete, revert, cleanup, propdel |
+| tcpdump | tcpdump 4.99.4 help and man page | root entry with 63 flags and 1 argument; packet capture options, expressions, examples |
+| tshark | tshark 4.2.2 help and man page | root entry with 75 flags; Wireshark CLI capture and display filters, fields |
 
-The 20 packs hold 12,025 entries across 20 tools (about 13.8 MB gzipped in
+The 39 packs hold 12,134 entries across 39 tools (about 14.8 MB gzipped in
 total). Only the bootstrap packs are embedded in the binary (git about 293 KB
 and curl about 45 KB gzipped); larger packs are installed on demand with
 `spell add`. Two adapters intentionally curate coverage: aws expands operations

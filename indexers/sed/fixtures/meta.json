@@ -1,0 +1,9 @@
+{
+  "id": "sed",
+  "name": "sed",
+  "summary": "Stream editor for filtering and transforming text",
+  "version": "4.9",
+  "source_kind": "help",
+  "source_ref": "err0r Ubuntu 24.04: sed (GNU sed) 4.9 --help",
+  "adapter_version": "1"
+}

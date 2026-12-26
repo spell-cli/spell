@@ -1,0 +1,18 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "cmake -S <path-to-source> -B <path-to-build>",
+        "description": "Configure a project from an explicit source and build directory"
+      },
+      {
+        "command": "cmake --build <dir>",
+        "description": "Build a CMake-generated project binary tree"
+      },
+      {
+        "command": "cmake --install <dir>",
+        "description": "Install a CMake-generated project binary tree"
+      }
+    ]
+  }
+}

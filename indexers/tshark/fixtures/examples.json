@@ -1,0 +1,38 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "tshark -i <interface> -w <outfile>",
+        "description": "Capture packets from an interface and write them to a pcapng file"
+      },
+      {
+        "command": "tshark -i <interface> -f \"host example.com\"",
+        "description": "Capture traffic on an interface using a libpcap capture filter"
+      },
+      {
+        "command": "tshark -r <file> -Y \"http\"",
+        "description": "Read a capture file and display only HTTP packets with a display filter"
+      },
+      {
+        "command": "tshark -e frame.number -e ip.addr -e udp -e _ws.col.info",
+        "description": "Select fields to print when field output is enabled"
+      },
+      {
+        "command": "tshark -T fields -E separator=, -E quote=d",
+        "description": "Format field output with a comma separator and double quotes"
+      },
+      {
+        "command": "tshark -G elastic-mapping --elastic-mapping-filter ip,udp,dns",
+        "description": "Dump an Elasticsearch mapping limited to IP, UDP, and DNS"
+      },
+      {
+        "command": "tshark -b filesize:1000 -b files:5",
+        "description": "Use a ring buffer of five files of up to 1000 kB each"
+      },
+      {
+        "command": "tshark -d tcp.port==8888,http",
+        "description": "Decode traffic on TCP port 8888 as HTTP"
+      }
+    ]
+  }
+}

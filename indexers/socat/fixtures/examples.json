@@ -1,0 +1,30 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "socat - TCP4:example.com:80",
+        "description": "Transfer data between STDIO (-) and a TCP4 connection to port 80 of example.com."
+      },
+      {
+        "command": "socat TCP4-LISTEN:8080 TCP4:example.com:80",
+        "description": "Simple TCP port forwarder: listen on local port 8080 and forward a connection to example.com port 80."
+      },
+      {
+        "command": "socat - SSL:example.com:4443,cafile=./server.crt,cert=./client.pem",
+        "description": "OpenSSL client connection to an SSL server, with a trust certificate file and a client certificate."
+      },
+      {
+        "command": "socat -u /tmp/readdata,seek-end=0,ignoreeof STDIO",
+        "description": "Unidirectional transfer from a file in tail -f mode to standard output."
+      },
+      {
+        "command": "socat -u TCP4-LISTEN:3334,reuseaddr,fork OPEN:/tmp/in.log,creat,append",
+        "description": "Network message collector: append data from each TCP connection on port 3334 to a log file."
+      },
+      {
+        "command": "socat TCP4-LISTEN:2022,reuseaddr,fork PROXY:proxy.example.com:example.com:22,proxyport=3128,proxyauth=username:password",
+        "description": "Forward connections on port 2022 through an HTTP proxy at proxy.example.com port 3128 to example.com port 22."
+      }
+    ]
+  }
+}

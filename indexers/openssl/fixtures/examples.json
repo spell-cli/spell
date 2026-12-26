@@ -1,0 +1,28 @@
+{
+  "examples": {
+    "x509": [
+      {
+        "command": "openssl x509 -in cert.pem -noout -text",
+        "description": "Print a certificate in text form"
+      }
+    ],
+    "req": [
+      {
+        "command": "openssl req -new -key key.pem -out req.pem",
+        "description": "Generate a new certificate request from an existing key"
+      }
+    ],
+    "genpkey": [
+      {
+        "command": "openssl genpkey -algorithm RSA -out key.pem",
+        "description": "Generate an RSA private key"
+      }
+    ],
+    "ca": [
+      {
+        "command": "openssl ca -in req.pem -out newcert.pem",
+        "description": "Sign a certificate request with the configured CA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "tcpdump -i <interface>",
+        "description": "Capture packets on the named interface"
+      },
+      {
+        "command": "tcpdump -i <interface> port 80",
+        "description": "Capture traffic on the named interface matching TCP port 80"
+      },
+      {
+        "command": "tcpdump -r <file>",
+        "description": "Read packets from a saved capture file"
+      },
+      {
+        "command": "tcpdump -w <file>",
+        "description": "Write raw packets to a savefile"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "socat",
+  "name": "socat",
+  "summary": "Multipurpose relay (SOcket CAT)",
+  "version": "1.8.0.0",
+  "source_kind": "manpage",
+  "source_ref": "socat 1.8.0.0 socat(1), socat -h, and socat -hh on Ubuntu 24.04",
+  "adapter_version": "1"
+}

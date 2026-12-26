@@ -1,0 +1,14 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "awk '{ sum += $1 }; END { print sum }' file",
+        "description": "Sum the first field of each input line"
+      },
+      {
+        "command": "awk -F: '{ print $1 }' /etc/passwd",
+        "description": "Print the first colon-separated field of each line"
+      }
+    ]
+  }
+}

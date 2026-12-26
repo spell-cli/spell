@@ -1,0 +1,9 @@
+{
+  "id": "tshark",
+  "name": "tshark",
+  "summary": "Dump and analyze network traffic",
+  "version": "4.2.2",
+  "source_kind": "manpage",
+  "source_ref": "TShark (Wireshark) 4.2.2 -h and tshark(1) man page on Ubuntu 24.04",
+  "adapter_version": "1"
+}

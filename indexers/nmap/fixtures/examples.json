@@ -1,0 +1,22 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "nmap -v <target>",
+        "description": "Scan a target verbosely"
+      },
+      {
+        "command": "nmap -sS -O <target>",
+        "description": "Launch a stealth SYN scan and try to determine the operating system"
+      },
+      {
+        "command": "nmap -sV -p 22,53,110,143,4564 <target>",
+        "description": "Scan selected ports and detect service versions"
+      },
+      {
+        "command": "nmap -Pn -p 80 -oX scan.xml -oG scan.gnmap <target>",
+        "description": "Skip host discovery and save the scan in XML and grepable formats"
+      }
+    ]
+  }
+}

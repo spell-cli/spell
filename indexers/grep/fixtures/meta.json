@@ -1,0 +1,9 @@
+{
+  "id": "grep",
+  "name": "grep",
+  "summary": "Search for PATTERNS in each FILE",
+  "version": "3.11",
+  "source_kind": "help",
+  "source_ref": "err0r Ubuntu 24.04: grep (GNU grep) 3.11 --help",
+  "adapter_version": "1"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "ssh",
+  "name": "ssh",
+  "summary": "OpenSSH remote login client",
+  "version": "9.6p1",
+  "source_kind": "manpage",
+  "source_ref": "OpenSSH_9.6p1 Ubuntu-3ubuntu13.20 ssh(1) and ssh usage on Ubuntu 24.04",
+  "adapter_version": "1"
+}

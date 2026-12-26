@@ -1,0 +1,9 @@
+{
+  "id": "john",
+  "name": "john",
+  "summary": "Password cracker for weak passwords",
+  "version": "1.9.0",
+  "source_kind": "manpage",
+  "source_ref": "john 1.9.0 no-argument usage and man john on Ubuntu 24.04 (package 1.9.0-2build1)",
+  "adapter_version": "1"
+}

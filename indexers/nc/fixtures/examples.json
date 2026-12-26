@@ -1,0 +1,38 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "nc -l 1234",
+        "description": "Listen for an incoming connection on port 1234."
+      },
+      {
+        "command": "nc -N 127.0.0.1 1234",
+        "description": "Connect to 127.0.0.1 port 1234 and shut down the network socket after EOF on stdin."
+      },
+      {
+        "command": "nc -p 31337 -w 5 host.example.com 42",
+        "description": "Open a TCP connection to port 42 of host.example.com using source port 31337 and a 5 second timeout."
+      },
+      {
+        "command": "nc -u host.example.com 53",
+        "description": "Open a UDP connection to port 53 of host.example.com."
+      },
+      {
+        "command": "nc -s 10.1.2.3 host.example.com 42",
+        "description": "Open a TCP connection to host.example.com port 42 using 10.1.2.3 as the local source address."
+      },
+      {
+        "command": "nc -lU /var/tmp/dsocket",
+        "description": "Create and listen on a Unix-domain stream socket."
+      },
+      {
+        "command": "nc -zv host.example.com 20-30",
+        "description": "Scan ports 20-30 on host.example.com in zero-I/O verbose mode and report open ports."
+      },
+      {
+        "command": "nc -x10.2.3.4:8080 -Xconnect host.example.com 42",
+        "description": "Connect to host.example.com port 42 through an HTTP CONNECT proxy at 10.2.3.4:8080."
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "find",
+  "name": "find",
+  "summary": "Search for files in a directory hierarchy",
+  "version": "4.9.0",
+  "source_kind": "help",
+  "source_ref": "err0r Ubuntu 24.04: find (GNU findutils) 4.9.0 --help",
+  "adapter_version": "1"
+}

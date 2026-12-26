@@ -1,0 +1,26 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "nikto -host <target>",
+        "description": "Scan a target host"
+      },
+      {
+        "command": "nikto -host <target> -port 443 -ssl",
+        "description": "Scan a target over SSL on port 443"
+      },
+      {
+        "command": "nikto -host <target> -Tuning 9",
+        "description": "Run SQL injection tuning tests"
+      },
+      {
+        "command": "nikto -host <target> -output <file> -Format csv",
+        "description": "Write scan results in CSV format"
+      },
+      {
+        "command": "nikto -host <target> -Plugins <plugins>",
+        "description": "Run a specific plugin list"
+      }
+    ]
+  }
+}
