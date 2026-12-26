@@ -1,0 +1,9 @@
+{
+  "id": "svn",
+  "name": "svn",
+  "summary": "Subversion command-line client",
+  "version": "1.14.3",
+  "source_kind": "help",
+  "source_ref": "svn 1.14.3 help output on Ubuntu 24.04 (subversion 1.14.3-1build4)",
+  "adapter_version": "1"
+}

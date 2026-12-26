@@ -1,0 +1,9 @@
+{
+  "id": "openssl",
+  "name": "openssl",
+  "summary": "Cryptographic toolkit and SSL/TLS command-line utility",
+  "version": "3.0.13",
+  "source_kind": "help",
+  "source_ref": "OpenSSL 3.0.13 30 Jan 2024 (Ubuntu 24.04) help and command -help output",
+  "adapter_version": "1"
+}

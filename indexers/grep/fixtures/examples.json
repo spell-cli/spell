@@ -1,0 +1,10 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "grep -i 'hello world' menu.h main.c",
+        "description": "Search for a case-insensitive literal string in files"
+      }
+    ]
+  }
+}

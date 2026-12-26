@@ -1,0 +1,22 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "ssh user@host.example.com",
+        "description": "Log in to a remote host as user, using the documented [user@]hostname destination form."
+      },
+      {
+        "command": "ssh user@host.example.com command",
+        "description": "Execute a command on the remote host instead of starting a login shell."
+      },
+      {
+        "command": "ssh -f -L 6667:localhost:6667 server.example.com sleep 10",
+        "description": "Background ssh and forward local port 6667 to the remote IRC server, keeping the tunnel open with sleep 10."
+      },
+      {
+        "command": "ssh -o \"VerifyHostKeyDNS ask\" host.example.com",
+        "description": "Verify the host key using DNS SSHFP records and ask before accepting an unknown key."
+      }
+    ]
+  }
+}

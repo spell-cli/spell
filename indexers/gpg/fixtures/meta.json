@@ -1,0 +1,9 @@
+{
+  "id": "gpg",
+  "name": "gpg",
+  "summary": "OpenPGP encryption and signing tool",
+  "version": "2.4.4",
+  "source_kind": "manpage",
+  "source_ref": "GnuPG 2.4.4 --help, --dump-options, and gpg(1) man page on Ubuntu 24.04",
+  "adapter_version": "1"
+}

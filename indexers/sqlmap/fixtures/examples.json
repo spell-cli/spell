@@ -1,0 +1,30 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "sqlmap -u <url> --batch",
+        "description": "Test a target URL without interactive prompts"
+      },
+      {
+        "command": "sqlmap -u <url> --dbs",
+        "description": "Enumerate databases"
+      },
+      {
+        "command": "sqlmap -u <url> -D <database> --tables",
+        "description": "Enumerate tables in a database"
+      },
+      {
+        "command": "sqlmap -u <url> -D <database> -T <table> --dump",
+        "description": "Dump entries from a table"
+      },
+      {
+        "command": "sqlmap -r <request-file> --level 5 --risk 3",
+        "description": "Test a saved HTTP request with maximum detection settings"
+      },
+      {
+        "command": "sqlmap -u <url> --current-user --current-db",
+        "description": "Retrieve the current DBMS user and database"
+      }
+    ]
+  }
+}

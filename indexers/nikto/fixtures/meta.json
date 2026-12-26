@@ -1,0 +1,9 @@
+{
+  "id": "nikto",
+  "name": "nikto",
+  "summary": "Web server scanner",
+  "version": "2.1.5",
+  "source_kind": "help",
+  "source_ref": "nikto -Help (Nikto 2.1.5) on Ubuntu 24.04 (package 1:2.1.5-3.1)",
+  "adapter_version": "1"
+}

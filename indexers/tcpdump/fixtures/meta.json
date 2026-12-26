@@ -1,0 +1,9 @@
+{
+  "id": "tcpdump",
+  "name": "tcpdump",
+  "summary": "Dump traffic on a network",
+  "version": "4.99.4",
+  "source_kind": "manpage",
+  "source_ref": "tcpdump 4.99.4 --help and tcpdump(8) man page on Ubuntu 24.04",
+  "adapter_version": "1"
+}

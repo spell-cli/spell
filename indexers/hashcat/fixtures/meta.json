@@ -1,0 +1,9 @@
+{
+  "id": "hashcat",
+  "name": "hashcat",
+  "summary": "Advanced password recovery and hash cracking tool",
+  "version": "6.2.6",
+  "source_kind": "help",
+  "source_ref": "hashcat --help (v6.2.6) on Ubuntu 24.04 (package 6.2.6+ds1-1build2)",
+  "adapter_version": "1"
+}

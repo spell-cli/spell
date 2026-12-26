@@ -1,0 +1,54 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "gpg -se -r <recipient> <file>",
+        "description": "Sign and encrypt a file for a recipient"
+      },
+      {
+        "command": "gpg --clear-sign <file>",
+        "description": "Make a cleartext signature"
+      },
+      {
+        "command": "gpg -sb <file>",
+        "description": "Make a detached signature"
+      },
+      {
+        "command": "gpg -u <key-id> -sb <file>",
+        "description": "Make a detached signature with the specified key"
+      },
+      {
+        "command": "gpg --encrypt --recipient <recipient> <file>",
+        "description": "Encrypt a file for a recipient"
+      },
+      {
+        "command": "gpg --decrypt <file>",
+        "description": "Decrypt a file"
+      },
+      {
+        "command": "gpg --symmetric <file>",
+        "description": "Encrypt a file with a symmetric passphrase"
+      },
+      {
+        "command": "gpg --verify <file>",
+        "description": "Verify a signed file"
+      },
+      {
+        "command": "gpg --list-keys <key-id>",
+        "description": "List keys matching a key ID"
+      },
+      {
+        "command": "gpg --fingerprint <key-id>",
+        "description": "Show the fingerprint for a key"
+      },
+      {
+        "command": "gpg --armor --export <key-id>",
+        "description": "Export a key in ASCII armored form"
+      },
+      {
+        "command": "gpg --import <file>",
+        "description": "Import keys from a file"
+      }
+    ]
+  }
+}

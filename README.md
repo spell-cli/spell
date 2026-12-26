@@ -150,10 +150,16 @@ spell                                     # interactive TUI with live suggestion
 ## Tool packs
 
 `spell` embeds a small bootstrap spellbook for `git` and `curl` and installs
-larger tool packs on demand with `spell add <tool>`. There are 20 available
-packs covering 12,025 entries, including AWS CLI, Azure, gcloud, Cloudflare,
-Docker, GitHub CLI, Kubernetes, Terraform, Vercel, Fly.io, Railway, Render,
-Supabase, Stripe, rclone, Netlify, Helm, apt, git, and curl.
+larger tool packs on demand with `spell add <tool>`. There are 39 available
+packs covering 12,134 entries, generated offline from pinned CLI fixtures:
+
+- Cloud, infrastructure, and developer platforms: AWS CLI, Azure, gcloud,
+  Cloudflare, Docker, GitHub CLI, Kubernetes, Terraform, Vercel, Fly.io,
+  Railway, Render, Supabase, Stripe, rclone, Netlify, and Helm.
+- System and package tools: apt, git, and curl.
+- Security and networking: gpg, hashcat, hydra, john, nc, nikto, nmap,
+  openssl, sqlmap, ssh, socat, tcpdump, and tshark.
+- Text, build, and file tools: awk, cmake, find, grep, sed, and svn.
 
 ```sh
 spell list

@@ -1,0 +1,26 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "hydra -l <login> -P <wordlist> ftp://example.com",
+        "description": "Test FTP logins with a password wordlist"
+      },
+      {
+        "command": "hydra -L <wordlist> -p <password> imap://example.com/PLAIN",
+        "description": "Test IMAP logins with a login wordlist"
+      },
+      {
+        "command": "hydra -C <login-password-file> -6 pop3s://[2001:db8::1]:143/TLS:DIGEST-MD5",
+        "description": "Use a colon-separated login and password file against POP3S"
+      },
+      {
+        "command": "hydra -L <wordlist> -P <wordlist> -M <targets-file> ssh",
+        "description": "Test login and password lists against multiple SSH targets"
+      },
+      {
+        "command": "hydra -U http-get",
+        "description": "Show usage details for the http-get service module"
+      }
+    ]
+  }
+}

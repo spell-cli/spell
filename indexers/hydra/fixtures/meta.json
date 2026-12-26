@@ -1,0 +1,9 @@
+{
+  "id": "hydra",
+  "name": "hydra",
+  "summary": "Tool to guess/crack valid login/password pairs",
+  "version": "9.5",
+  "source_kind": "help",
+  "source_ref": "hydra -h (THC Hydra v9.5) on Ubuntu 24.04 (package 9.5-1build3)",
+  "adapter_version": "1"
+}

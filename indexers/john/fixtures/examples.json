@@ -1,0 +1,30 @@
+{
+  "examples": {
+    "": [
+      {
+        "command": "john --show <password-file>",
+        "description": "Show cracked passwords for a password file"
+      },
+      {
+        "command": "john --single <password-file>",
+        "description": "Run single crack mode"
+      },
+      {
+        "command": "john --wordlist=<wordlist> --rules <password-file>",
+        "description": "Run wordlist mode with mangling rules"
+      },
+      {
+        "command": "john --incremental <password-file>",
+        "description": "Run incremental mode"
+      },
+      {
+        "command": "john --restore",
+        "description": "Restore an interrupted session"
+      },
+      {
+        "command": "john --test",
+        "description": "Run benchmarks and self tests"
+      }
+    ]
+  }
+}

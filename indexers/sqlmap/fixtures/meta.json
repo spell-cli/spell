@@ -1,0 +1,9 @@
+{
+  "id": "sqlmap",
+  "name": "sqlmap",
+  "summary": "Automatic SQL injection and database takeover tool",
+  "version": "1.8.4",
+  "source_kind": "help",
+  "source_ref": "sqlmap 1.8.4 -hh on Ubuntu 24.04 (package 1.8.4-1)",
+  "adapter_version": "1"
+}

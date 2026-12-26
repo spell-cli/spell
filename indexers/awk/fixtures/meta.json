@@ -1,0 +1,9 @@
+{
+  "id": "awk",
+  "name": "awk",
+  "summary": "Pattern scanning and processing language",
+  "version": "5.2.1",
+  "source_kind": "help",
+  "source_ref": "err0r Ubuntu 24.04: GNU Awk 5.2.1 --help",
+  "adapter_version": "1"
+}

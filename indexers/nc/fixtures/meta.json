@@ -1,0 +1,9 @@
+{
+  "id": "nc",
+  "name": "nc",
+  "summary": "Arbitrary TCP and UDP connections and listens",
+  "version": "1.226",
+  "source_kind": "manpage",
+  "source_ref": "OpenBSD netcat 1.226 (Debian patchlevel 1.226-1ubuntu2) nc(1) and nc -h on Ubuntu 24.04",
+  "adapter_version": "1"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "cmake",
+  "name": "cmake",
+  "summary": "Cross-platform build system generator",
+  "version": "3.28.3",
+  "source_kind": "help",
+  "source_ref": "cmake 3.28.3 --version and --help on Ubuntu 24.04",
+  "adapter_version": "1"
+}
